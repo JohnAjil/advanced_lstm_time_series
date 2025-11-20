@@ -1,0 +1,11 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+tensorflow>=2.10
+optuna
+shap
+statsmodels
+pytest
+joblib
+python-dotenv
